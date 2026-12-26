@@ -40,6 +40,17 @@ const Footer = () => {
           </div>
 
         </div>
+        <div className="mt-12 pt-8 border-t border-[#E5E0D8] text-center text-sm text-gray-500">
+          Projekt i system rezerwacji:{' '}
+          <a
+            href="https://brosystems.pl"
+            target="_blank"
+            rel="noopener"
+            className="hover:text-accent transition-colors"
+          >
+            BroSystems
+          </a>
+        </div>
       </div>
     </footer>
   );
